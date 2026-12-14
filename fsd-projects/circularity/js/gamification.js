@@ -8,7 +8,7 @@ var Gamification = (function () {
   "use strict";
 
   // Config: number of circles required to unlock gamification features
-  var REQUIRED_CIRCLE_COUNT = 50;
+  var REQUIRED_CIRCLE_COUNT = 49;
 
   // Private variables
   var player1 = null;
